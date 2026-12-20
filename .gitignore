@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/changelog.md
+!/apps_script/
+!/docs/
+!/test/
+/docs/content.js
+.DS_Store
